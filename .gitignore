@@ -1,0 +1,6 @@
+analyzes/.~lock.test_data.ods#
+
+traces/*
+
+bin/lru*
+bin/ship*
